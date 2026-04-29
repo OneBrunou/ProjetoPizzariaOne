@@ -20,3 +20,6 @@ html {
 body {
   margin-bottom: 60px;
 }
+.bg {
+    background: #20c997 !important;
+}
