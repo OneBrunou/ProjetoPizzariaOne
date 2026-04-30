@@ -2,14 +2,14 @@
 
 <div class="container mt-5 ">
     <div class="card shadow">
-        <div class="card-header bg text-white">
-            <h2 class="text-center">Monte a sua Pizza</h2>
+        <div class="card-header  bg-novoPedido bg text-white">
+            <h2 class="text-center ">Monte a sua Pizza</h2>
         </div>
         <div class="card-body bg-dark-subtle">
             <form action="NotaPedido" method="post">
                 <div class="mb-4">
                     <label class="form-label fw-bold">Tamanho:</label>
-                    <select asp-for="tamanho" class="form-select" required>
+                    <select asp-for="tamanho" class="form-select bg-pedido" required>
                         <option value="Pequena">Pequena (R$30,00)</option>
                         <option value="Média">Média (R$50,00)</option>
                         <option value="Grande">Grande (R$60,00)</option>
@@ -17,7 +17,7 @@
                 </div>
                 <div class="mb-4">
                     <label class="form-label fw-bold">Sabor:</label>
-                    <select asp-for="sabor" class="form-select" required>
+                    <select asp-for="sabor" class="form-select bg-pedido" required>
                         <option value="Queijo">Queijo</option>
                         <option value="Pepperoni">Pepperoni</option>
                         <option value="Calabresa">Calabresa (+10% no valor)</option>
@@ -30,7 +30,7 @@
                 </div>
                 <div class="mb-4">
                     <label class="form-label fw-bold">Borda Recheada (+R$10):</label>
-                    <select asp-for="borda" class="form-select" required>
+                    <select asp-for="borda" class="form-select bg-pedido" required>
                         <option value="Nenhuma">- Nenhuma -</option>
                         <option value="Borda de catupiry">Borda de catupiry</option>
                         <option value="Borda de cheddar">Borda de cheddar</option>
@@ -66,7 +66,7 @@
                     <input asp-for="endereco" class="form-control" placeholder="Bairro, Rua e Número" value="" required />
                     <small class="text-muted">Taxa de entrega R$10,00 (Previsão de entrega 1h após o pedido)</small>
                 </div>
-                <button type="submit" class="btn btn-success w-100 btn-lg">Fazer Pedido</button>
+                <button type="submit" class="btn btn-outline-danger w-100 btn-lg">Fazer Pedido</button>
             </form>
         </div>
     </div>

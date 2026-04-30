@@ -23,3 +23,20 @@ body {
 .bg {
     background: #20c997 !important;
 }
+.bg-nota {
+    background-color: #90D5F5 !important;
+}
+.bg-pedido {
+    background-color: #AC9DED !important;
+}
+.bg-novoPedido {
+    background-color: #AC9DED !important;
+}
+
+.logo {
+    color: #0000FC !important;
+}
+.pr-logo {
+    color: #4E1757 !important;
+}
+
