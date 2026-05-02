@@ -6,4 +6,10 @@
     <ImplicitUsings>enable</ImplicitUsings>
   </PropertyGroup>
 
+  <ItemGroup>
+    <None Include="wwwroot\images\Pizza1.jpg" />
+    <None Include="wwwroot\images\Pizza2.jpg" />
+    <None Include="wwwroot\images\Pizza3.jpg" />
+  </ItemGroup>
+
 </Project>

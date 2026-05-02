@@ -1,8 +1,54 @@
-﻿@{
-    ViewData["Title"] = "Home Page";
-}
 
-<div class="text-center">
-    <h1 class="display-4">Welcome</h1>
-    <p>Learn about <a href="https://learn.microsoft.com/aspnet/core">building Web apps with ASP.NET Core</a>.</p>
+<div id="carouselExampleFade"
+     class="carousel slide carousel-fade"
+     data-bs-ride="carousel">
+    <div class="carousel-inner">
+        <a asp-controller="Pizzaria" asp-action="NovoPedido">
+            <div class="carousel-item active">
+                <img src="images/pizza3.jpg" class="d-block w-100" alt="...">
+            </div>
+            <div class="carousel-item">
+                <img src="images/pizza2.jpg" class="d-block w-100" alt="...">
+            </div>
+            <div class="carousel-item">
+                <img src="images/pizza1.jpg" class="d-block w-100" alt="..." >
+            </div>
+        </a>
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleFade" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleFade" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+    </button>
+</div>
+
+<h3 class="text-center text-black">Faça o seu pedido e receba em casa em até uma hora!</h3>
+<div class="con">
+    <div class="card" style="width: 18rem;">
+        <img src="images/pizza1.jpg" class="card-img-top" alt="..."/>
+        <div class="card-body">
+            <h5 class="card-title">Pizza 4 queijos com tomate</h5>
+            <p class="card-text">Pizza tamanho média com quatro queijos, tomate e orégano.</p>
+            <a asp-controller="Pizzaria" asp-action="NovoPedido" class="btn bg-pedido">Pedido já!</a>
+        </div>
+    </div>
+    <div class="card" style="width: 18rem;">
+        <img src="images/Pizza4.jpg" class="card-img-top" alt="...">
+        <div class="card-body">
+            <h5 class="card-title">Pizza de queijo com bacon e peperonni.</h5>
+            <p class="card-text">Pizza tamanho média queijo, bacon e peperonni.</p>
+            <a asp-controller="Pizzaria" asp-action="NovoPedido" class="btn bg-pedido">Pedido já!</a>
+        </div>
+    </div>
+    <div class="card" style="width: 18rem;">
+        <img src="images/Pizza5.jpg" class="card-img-top" alt="...">
+        <div class="card-body">
+            <h5 class="card-title">Pizza de queijo com sardinha.</h5>
+            <p class="card-text">Pizza tamanho média com queijo e sardinha.</p>
+            <a asp-controller="Pizzaria" asp-action="NovoPedido" class="btn bg-pedido">Pedido já!</a>
+        </div>
+    </div>
 </div>
